@@ -44,7 +44,7 @@ Building reliable software, scalable APIs and event-driven systems.
 | Pure Agent Harness | AI agent orchestration |
 | TelemetryEventMesh | Event-driven systems |
 | Content Factory | Content automation |
-| Subtitle Translator | Real-time translation |
+| Kalıp Pusulası (Phrases Compass) | Real-time translation |
 
 ## Technical Writing
 
